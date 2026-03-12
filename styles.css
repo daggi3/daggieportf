@@ -226,7 +226,7 @@ background: linear-gradient(90deg, rgba(250, 240, 239, 1) 54%, rgba(0, 0, 0, 1) 
 }
 .project-cards{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
 }
 
 .project-card{
